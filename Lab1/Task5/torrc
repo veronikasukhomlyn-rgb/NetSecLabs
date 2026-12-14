@@ -1,0 +1,5 @@
+DataDirectory C:/Users/Nika/Desktop/Lab1/Task5/tor-data/state
+
+HiddenServiceDir C:/Users/Nika/Desktop/Lab1/Task5/tor-data/onion
+HiddenServicePort 80 127.0.0.1:8080
+HiddenServiceVersion 3
